@@ -1,8 +1,8 @@
 118@SP4-L45-C4 MINGW64 ~
-$ git config --global user.name "Pavel"
+$ git config --global user.name "Budko"
 
 118@SP4-L45-C4 MINGW64 ~
-$ git config --global user.email astapenko.02042005@mail.ru
+$ git config --global user.email budko-dasha@inbox.ru
 
 118@SP4-L45-C4 MINGW64 ~
 $ mkdir Desktop/git_exe
@@ -64,13 +64,13 @@ $  git push origin master
 $ git clone https://github.com/NurikD/Exam-.git
 
 118@SP4-L45-C4 MINGW64 ~/Desktop/git_exe/hello.txt (master)
-$ git branch Nurlo
+$ git branch Dasha
 
 118@SP4-L45-C4 MINGW64 ~/Desktop/git_exe/hello.txt (master)
 $ git branch
 
 118@SP4-L45-C4 MINGW64 ~/Desktop/git_exe/hello.txt (master)
-$ git checkout Nurlo
+$ git checkout Dasha
 
 118@SP4-L45-C4 MINGW64 ~/Desktop/git_exe/hello.txt (Nurlo)
 $ git add feature.txt
@@ -89,12 +89,12 @@ $ git add uzbpower.txt
 
 118@SP4-L45-C4 MINGW64 ~/Desktop/git_exe/hello.txt (Nurlo)
 $ git commit -m "New feature complete."
+
 118@SP4-L45-C4 MINGW64 ~/Desktop/git_exe/hello.txt (Nurlo)
 $ git checkout master
-Switched to branch 'master'
 
 118@SP4-L45-C4 MINGW64 ~/Desktop/git_exe/hello.txt (master)
-$ git merge Nurlo
+$ git merge Dasha
 
 118@SP4-L45-C4 MINGW64 ~/Desktop/git_exe/hello.txt (master)
-$ git branch -d Nurlo
+$ git branch -d Dasha
